@@ -1,3 +1,9 @@
+name: test eessi 
+
+on:
+  push:
+  pull-request:
+
 jobs:
   ubuntu-minimal:
     runs-on: ${{ matrix.os }}
